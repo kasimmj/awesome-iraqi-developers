@@ -55,7 +55,7 @@
 
 | Developer | Focus | Profile | Notable Work |
 |-----------|-------|---------|--------------|
-| **Kasim Mohammed** | Mobile · VR · AI · EdTech | [@kasimmj](https://github.com/kasimmj) | [Kasim.VR](https://kasimmj.com/portfolio), [iraqi-arabic-nlp](https://github.com/kasimmj/iraqi-arabic-nlp), [local-ai-stack](https://github.com/kasimmj/local-ai-stack) |
+| **Kasim Mohammed** | Mobile · VR · AI · EdTech | [@kasimmj](https://github.com/kasimmj) | [Pro Team](https://kasimmj.com/portfolio), [iraqi-arabic-nlp](https://github.com/kasimmj/iraqi-arabic-nlp), [local-ai-stack](https://github.com/kasimmj/local-ai-stack) |
 | _Your name here?_ | _What you do_ | [@your-handle](https://github.com/your-handle) | _Link to your best work_ |
 
 > 💡 **Self-add via PR!** See [Contributing](#-contributing) below. We do not pre-curate by reputation — show your work and you're in.
@@ -99,7 +99,6 @@
 - **Iraqi Programmers (Telegram)** — Active Telegram group for Q&A and job sharing
 - **Baghdad Dev Meetup** — Periodic in-person meetups in Baghdad
 - **Hadath Tech** — Iraqi tech media and event organizer
-- **EURAS NexGen** — Iraqi students/grads connecting with Eurasian universities
 - **Iraqi Female Coders** — Community for women in tech across Iraq
 - _Add yours via PR_
 
@@ -120,7 +119,6 @@
 - **The Odin Project** — Full-stack web dev curriculum
 
 ### Iraqi-specific
-- **University curricula at Al-Mustaqbal University, University of Baghdad, University of Babylon, University of Mosul**
 - _Add your favorite local resource_
 
 ---
@@ -144,7 +142,6 @@
 
 - **University of Baghdad** — College of Information Engineering
 - **University of Technology — Iraq** — CS department
-- **Al-Mustaqbal University** — Computer Engineering Techniques (EURAS member)
 - **University of Babylon** — CS department
 - **University of Mosul** — CS department
 - **American University of Iraq, Baghdad (AUIB)** — English-medium CS
@@ -158,7 +155,6 @@
 |-------|-----------|-------|
 | **Iraq Tech Summit** | Annual | Industry-wide |
 | **Baghdad Tech Meetup** | Monthly | Local |
-| **EURIE (Eurasia)** | Annual | Academic + Tech (Iraqi reps welcome) |
 | **GITEX (Dubai)** | Annual | Regional, many Iraqi attendees |
 | **The Big 5 (Dubai)** | Annual | Construction tech + VR/AR |
 | _Add a local event_ | — | — |
